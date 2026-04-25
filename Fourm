@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+  </head>
+  <body>
+    <form>
+      <label>
+        <u>first name</u>
+        <input
+          type=" first name"
+          option
+          value=""
+          name=" first name"
+          maxlength="16"
+          placeholder="first name"
+        />
+      </label>
+
+
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+      <label>
+        <u> username</u>
+        <input type="taxt" name="username" maxlength="6" minlength="4" />
+      </label>
+
+      <br />
+
+      <label>
+        <u>email</u>
+        <input type="email" name="email" maxlength="25" />
+      </label>
+
+
+      
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+      <label>
+        date of bearth
+        <input type="date" name="date bearth" />
+      </label>
+
+      <br />
+
+      <label>
+        <u>password</u>
+        <input type="number" name="password" minlength="8" maxlength="12" />
+      </label>
+
+
+      
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+      <label>
+        <u> phone no</u>
+        <input type="number" name="phone no" maxlength="11" minlength="10" />
+      </label>
+
+      <br />
+
+      <label><u>AGE:</u> <input type="" name="age" /> </label><br />
+      <p>garder</p>
+      <b>male</b>
+      <input type="radio" name="g" />
+      female
+      <input type="radio" name="g" />
+
+      <label>you are robot</label>
+      <input type="radio" name="i" />
+
+      <br />
+
+      <button>don</button>
+    </form>
+  </body>
+</html>
